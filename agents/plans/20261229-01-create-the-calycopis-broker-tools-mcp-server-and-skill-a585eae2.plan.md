@@ -256,7 +256,7 @@ These extensions do not change the initial scope.
 ## Status
 
 status: implemented
-details: Implemented in [`336d3cf`](https://github.com/uksrc/Calycopis-broker-tools/commit/336d3cf) and merged in [`d071ada`](https://github.com/uksrc/Calycopis-broker-tools/commit/d071ada) via [PR #1](https://github.com/uksrc/Calycopis-broker-tools/pull/1). Unit, protocol and live broker checks passed, and the wheel built. The generated-client issue remains open as [uksrc/Calycopis-openapi#51](https://github.com/uksrc/Calycopis-openapi/issues/51), and the `UKSRC_REPO_USERNAME`/`UKSRC_REPO_PASSWORD` Actions secrets still need confirmation before publishing.
+details: Implemented in [`336d3cf`](https://github.com/uksrc/Calycopis-broker-tools/commit/336d3cf) and merged in [`d071ada`](https://github.com/uksrc/Calycopis-broker-tools/commit/d071ada) via [PR #1](https://github.com/uksrc/Calycopis-broker-tools/pull/1). Unit, protocol and live broker checks passed, and the wheel built. The generated-client issue remains open as [uksrc/Calycopis-openapi#51](https://github.com/uksrc/Calycopis-openapi/issues/51). The `UKSRC_REPO_USERNAME` and `UKSRC_REPO_PASSWORD` Actions secrets are configured; the [publish job](https://github.com/uksrc/Calycopis-broker-tools/actions/runs/52473639530/job/162331523589) succeeded and published [`calycopis_broker_tools-0.1.0.dev0-py3-none-any.whl`](https://repo.dev.uksrc.org/repository/localpypi/packages/calycopis-broker-tools/0.1.0.dev0/calycopis_broker_tools-0.1.0.dev0-py3-none-any.whl) to the UKSRC Nexus repository.
 
 ## AIMetrics
 
@@ -314,6 +314,16 @@ AIMetrics: [
     },
     {
     "timestamp": "2026-12-29T07:38:00",
+    "name": "@deepseek-ai/dsh",
+    "version": "0.2.2-rc.5",
+    "model": "deepseek-flash",
+    "contribution": {
+      "value": 2,
+      "units": "%"
+      }
+    },
+    {
+    "timestamp": "2026-12-29T07:45:00",
     "name": "@deepseek-ai/dsh",
     "version": "0.2.2-rc.5",
     "model": "deepseek-flash",
